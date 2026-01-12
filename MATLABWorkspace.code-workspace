@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "SenalCuadrada",
+			"path": "../../../Documentos/PlatformIO/Projects/SenalCuadrada"
+		},
+		{
+			"name": "UNOFrecuencimetro",
+			"path": "../../../Documentos/PlatformIO/Projects/UNOFrecuencimetro"
+		}
+	],
+	"settings": {}
+}
